@@ -1,0 +1,6 @@
+[book]
+title = "The Rust Style Guide 非公式日本語訳"
+authors = ["The Rust Style Team"]
+
+[output.html]
+git-repository-url = "https://github.com/rust-developers-jp/rust-style-guide-ja"
